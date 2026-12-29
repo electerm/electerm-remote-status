@@ -4,7 +4,7 @@ import pug from 'pug'
 import stylus from 'stylus'
 import lang from './src/data/en.json' with { type: 'json' }
 
-const icon = 'https://electerm.org/electerm.png'
+const icon = 'https://electerm.org/apple-touch-icon.png'
 const html = pug.renderFile('src/views/index.pug', { lang, icon })
 const styles = await readFile('src/css/home.styl', 'utf8')
 const css = stylus(styles).set('filename', 'src/css/home.styl').set('include css', true).render()

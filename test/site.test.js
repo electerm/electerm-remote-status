@@ -8,7 +8,7 @@ const read = name => readFileSync('public/' + name, 'utf8')
 const html = read('index.html')
 
 test('header and favicon share the electerm.org logo', () => {
-  const logo = 'https://electerm.org/electerm.png'
+  const logo = 'https://electerm.org/apple-touch-icon.png'
   assert.ok(html.includes('<link rel="icon" href="' + logo + '">'))
   assert.ok(html.includes('<img src="' + logo + '"'))
   assert.ok(read('_headers').includes('img-src ' + logo + ';'))

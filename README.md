@@ -21,7 +21,7 @@ Direct WebRTC media bypasses the server. Relayed traffic and signaling share the
 
 ## Site structure
 
-The dashboard follows the [Remote homepage](https://github.com/electerm/electerm-remote-site) layout. Both sites use the [electerm.org logo](https://electerm.org/electerm.png) for their header and favicon.
+The dashboard follows the [Remote homepage](https://github.com/electerm/electerm-remote-site) layout. Both sites use the [electerm.org logo](https://electerm.org/apple-touch-icon.png) for their header and favicon.
 
 - `src/views/index.pug` assembles the Pug components in `src/views/parts/`.
 - `src/css/home.styl` imports the styles under `src/css/parts/`.
