@@ -1,0 +1,61 @@
+{
+  "states": {
+    "operational": {
+      "tone": "good",
+      "title": "All systems operational",
+      "summary": "Ready for new remote sessions."
+    },
+    "checking": {
+      "tone": "neutral",
+      "title": "Checking the relay",
+      "summary": "The signaling server is accepting new sessions."
+    },
+    "sessions_full": {
+      "tone": "warn",
+      "title": "All sessions in use",
+      "summary": "Try again after a session ends or host your own server."
+    },
+    "invitations_full": {
+      "tone": "warn",
+      "title": "Invitation queue full",
+      "summary": "Existing invitations still work. Try creating a new one later."
+    },
+    "degraded": {
+      "tone": "warn",
+      "title": "Relay TLS unavailable",
+      "summary": "Direct connections may still work."
+    },
+    "quota_exhausted": {
+      "tone": "warn",
+      "title": "Daily traffic limit reached",
+      "summary": "Try again after 00:00 UTC or host your own server."
+    },
+    "meter_unavailable": {
+      "tone": "bad",
+      "title": "Traffic meter unavailable",
+      "summary": "New sessions are paused until metering recovers."
+    },
+    "unavailable": {
+      "tone": "bad",
+      "title": "Service status unavailable",
+      "summary": "No fresh response from the server. Retrying automatically."
+    }
+  },
+  "components": [
+    {
+      "id": "broker",
+      "name": "Signaling server",
+      "description": "Invitations and session setup"
+    },
+    {
+      "id": "relay",
+      "name": "TURN relay",
+      "description": "TLS listener and certificate"
+    },
+    {
+      "id": "meter",
+      "name": "Traffic meter",
+      "description": "Shared daily outbound allowance"
+    }
+  ]
+}

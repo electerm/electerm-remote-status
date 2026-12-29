@@ -1,0 +1,88 @@
+main {
+  --tone: var(--muted);
+  --wash: var(--sheet);
+}
+main[data-tone='good'] {
+  --tone: var(--green);
+  --wash: var(--soft);
+}
+main[data-tone='warn'] {
+  --tone: var(--gold);
+  --wash: var(--amber);
+}
+main[data-tone='bad'] {
+  --tone: var(--red);
+  --wash: var(--pink);
+}
+.intro {
+  margin: 32px 0 14px;
+}
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 6px 0 6px 8px;
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+}
+button:hover {
+  color: var(--ink);
+}
+button:disabled svg {
+  animation: spin 1.2s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.banner {
+  background: var(--wash);
+  border-color: color-mix(in srgb, var(--tone) 22%, var(--wash));
+  min-height: 150px;
+  gap: 20px;
+  padding: 26px 235px 26px 30px;
+  position: relative;
+  overflow: hidden;
+}
+.banner h2 {
+  font-size: clamp(24px, 3vw, 32px);
+  line-height: 1.18;
+  letter-spacing: -1.1px;
+  font-weight: 650;
+}
+.banner p {
+  font-size: 14px;
+  margin-top: 7px;
+  color: color-mix(in srgb, var(--ink) 65%, var(--wash));
+}
+.symbol {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--tone);
+  color: var(--wash);
+  flex: none;
+  display: grid;
+  place-items: center;
+}
+.symbol svg {
+  width: 32px;
+  height: 32px;
+  stroke-width: 3;
+}
+.art {
+  position: absolute;
+  right: -2px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 160px;
+  width: 260px;
+  color: var(--tone);
+  stroke: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  button:disabled svg {
+    animation: none;
+  }
+}

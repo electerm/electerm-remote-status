@@ -1,0 +1,14 @@
+.intro
+  h1 Service status
+  button#refresh(aria-label='Refresh status' title='Refresh status')
+    span#time Checking
+    svg(viewBox='0 0 24 24' aria-hidden='true')
+      path(d='M20 10a8.2 8.2 0 1 0-.7 6M20 4v6h-6')
+section.banner(aria-live='polite')
+  .symbol
+    svg(viewBox='0 0 32 32' aria-hidden='true')
+      path#mark(d='M9 16h14')
+  div
+    h2#title Checking service status
+    p#summary Connecting to Electerm Remote…
+  include ../../static/banner.svg

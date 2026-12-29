@@ -1,0 +1,17 @@
+header {
+  height: 84px;
+  border-bottom: 1px solid var(--line);
+}
+header div {
+  gap: 12px;
+  font-size: 20px;
+  letter-spacing: -0.7px;
+}
+nav {
+  gap: 24px;
+}
+nav a {
+  gap: 6px;
+  font-size: 14px;
+  color: var(--muted);
+}

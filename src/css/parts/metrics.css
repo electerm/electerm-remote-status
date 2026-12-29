@@ -1,0 +1,61 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 18px 0 32px;
+}
+.card {
+  padding: 22px 24px;
+}
+.card h3 svg {
+  color: var(--muted);
+}
+.metric {
+  align-items: baseline;
+  gap: 9px;
+  color: var(--muted);
+  margin: 12px 0 14px;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.metric b {
+  font-size: 36px;
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+  color: var(--ink);
+  font-weight: 620;
+}
+.slots,
+progress {
+  display: flex;
+  gap: 4px;
+  height: 8px;
+  margin: 0 0 12px;
+  appearance: none;
+  border: none;
+  width: 100%;
+}
+.slots i {
+  flex: 1;
+  border-radius: 2px;
+  background: var(--line);
+}
+.slots i.free {
+  background: var(--green);
+}
+progress {
+  display: block;
+  background: var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  accent-color: var(--green);
+}
+progress::-webkit-progress-bar {
+  background: var(--line);
+}
+progress::-webkit-progress-value {
+  background: var(--green);
+}
+progress::-moz-progress-bar {
+  background: var(--green);
+}

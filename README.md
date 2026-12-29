@@ -19,6 +19,19 @@ GET or HEAD `/api/status`. Browser clients can read the JSON cross-origin. Succe
 
 Direct WebRTC media bypasses the server. Relayed traffic and signaling share the daily budget. For more capacity, [run your own broker](https://github.com/electerm/electerm-remote-server).
 
+## Site structure
+
+The dashboard follows the [Remote homepage](https://github.com/electerm/electerm-remote-site) layout. Both sites use the [electerm.org logo](https://electerm.org/electerm.png) for their header and favicon.
+
+- `src/views/index.pug` assembles the Pug components in `src/views/parts/`.
+- `src/css/home.styl` imports the styles under `src/css/parts/`.
+- `src/js/pages/home.js` refreshes the dashboard. Individual renderers live in `src/js/parts/`.
+- `src/data/en.json` holds the status messages and component descriptions.
+- `src/static/` contains the illustration and response headers.
+- `src/worker.js` serves the API and passes static requests to Cloudflare Assets.
+
+Wrangler runs `node build.js` before development and deployment. Edit the source files in `src/`. The generated `public/` directory is ignored by Git.
+
 ## Development and deployment
 
 Use Node.js 24. Run `npm ci`, `npm test`, then `npm run dev`. The local Worker reads the live public status feed. Run `npm run build` for a deployment dry run.

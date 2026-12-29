@@ -1,0 +1,23 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='utf-8')
+    meta(name='viewport' content='width=device-width, initial-scale=1')
+    meta(name='description' content='Live service health, available sessions and daily traffic for Electerm Remote.')
+    title Service status · Electerm Remote
+    link(rel='icon' href=icon)
+    link(rel='stylesheet' href='/style.css')
+    script(src='/status.js' defer)
+  body
+    include parts/header
+    main(data-tone='neutral')
+      include parts/banner
+      .grid
+        include parts/sessions
+        include parts/traffic
+      include parts/components
+      aside
+        span#duration Official service
+        span Need more capacity? #[a(href='https://github.com/electerm/electerm-remote-server') Host your own server ↗]
+      noscript Enable JavaScript for live updates or open the #[a(href='/api/status') JSON API].
+    include parts/footer

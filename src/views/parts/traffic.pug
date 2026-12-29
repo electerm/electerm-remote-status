@@ -1,0 +1,10 @@
+section.card
+  h3
+    svg(viewBox='0 0 24 24' aria-hidden='true')
+      path(d='M7 20V4m-5 5 5-5 5 5m5-5v16m-5-5 5 5 5-5')
+    | Daily traffic used
+  .metric
+    b#used —
+    span#allowance
+  progress#traffic(value='0' max='100' aria-label='Daily traffic used')
+  p#reset Waiting for the traffic meter

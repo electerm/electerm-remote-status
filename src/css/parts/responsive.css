@@ -1,0 +1,91 @@
+@media (max-width: 720px) {
+  .banner {
+    padding: 24px;
+    min-height: 130px;
+  }
+  .art {
+    display: none;
+  }
+  .card {
+    padding: 18px;
+  }
+  .metric {
+    font-size: 14px;
+  }
+  .metric b {
+    font-size: 30px;
+  }
+}
+@media (max-width: 580px) {
+  body {
+    padding: 0 16px;
+  }
+  header {
+    height: 68px;
+  }
+  header div {
+    font-size: 16px;
+    gap: 8px;
+  }
+  header img {
+    width: 30px;
+    height: 30px;
+  }
+  nav {
+    gap: 13px;
+  }
+  nav a {
+    font-size: 13px;
+  }
+  .intro {
+    margin: 20px 0 10px;
+  }
+  .intro h1,
+  .systems h2 {
+    font-size: 16px;
+  }
+  button {
+    font-size: 12px;
+  }
+  .banner {
+    gap: 13px;
+    padding: 20px 16px;
+  }
+  .banner h2 {
+    font-size: 22px;
+    letter-spacing: -0.7px;
+  }
+  .symbol {
+    width: 35px;
+    height: 35px;
+  }
+  .symbol svg {
+    width: 24px;
+    height: 24px;
+  }
+  .banner p,
+  .row p {
+    font-size: 12px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    margin: 12px 0 22px;
+    gap: 12px;
+  }
+  .metric {
+    margin: 8px 0 12px;
+  }
+  .box {
+    padding: 0 16px;
+  }
+  .state {
+    font-size: 12px;
+    gap: 6px;
+  }
+  aside {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: 24px;
+  }
+}

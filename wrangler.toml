@@ -8,6 +8,10 @@ preview_urls = false
 pattern = "remote-status.electerm.org"
 custom_domain = true
 
+[build]
+command = "node build.js"
+watch_dir = "src"
+
 [assets]
 directory = "./public"
 binding = "ASSETS"

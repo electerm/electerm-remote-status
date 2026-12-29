@@ -1,0 +1,9 @@
+section.systems
+  h2 Components
+  .box
+    each component in lang.components
+      .row
+        div
+          h3= component.name
+          p= component.description
+        span.state(id=component.id) Checking
